@@ -1,0 +1,235 @@
+<!-- META products: [CE, LE, EE, UE] -->
+<!-- DOCTOC SKIP -->
+#### DBeaver Desktop Documentation
+
+#### General User Guide
+- [Getting started](Getting-started.md)
+  - [Installation](Installation.md)
+  - [How to import license](How-to-Import-License.md)
+  - [Application window overview](Application-Window-Overview.md)
+  - [Basic operations in DBeaver](Basic-operations.md)
+
+- Views
+  - [Database Navigator](Database-Navigator.md)
+    - [Filter Database Objects](Filter-Database-Objects.md)
+    - [Configure Filters](Configure-Filters.md)
+    - [Simple and Advanced View](Simple-and-Advanced-View.md)
+  - [Projects View](Projects-View.md)
+  - [Project Explorer](Project-Explorer.md)
+  - [Query Manager](Query-Manager.md)
+  - [Background Tasks](Background-Tasks.md)
+- [Database Object Editor](Database-Object-Editor.md)
+  - [Data Editor](Data-Editor.md)
+    - [Navigation](Navigation.md)
+    - [Data View and Format](Data-View-and-Format.md)
+    - [Data Filters](Data-Filters.md)
+    - [Data Refresh](Data-Refresh.md)
+    - [Data Viewing and Editing](Data-Viewing-and-Editing.md)
+    - [Panels](Panels.md)
+    - [Managing Charts](Managing-Charts.md)
+    - [Data Search](Data-Search.md)
+    - [SQL Generation](SQL-Generation.md)
+    - [Working with spatial/GIS data](Working-with-Spatial-GIS-data.md)
+    - [Working with XML and JSON](Working-with-XML-and-JSON.md)
+    - [Managing Data Formats](Managing-Data-Formats.md)
+    - [Virtual column expressions](Virtual-column-expressions.md)
+    - [Backup and restore](Backup-Restore.md)
+  - [Data Transfer](Data-transfer.md)
+    - [Data Export](Data-export.md)
+    - [Data Import](Data-import.md)
+  - [Properties Editor](Properties-Editor.md)
+  - [Diagrams](ER-Diagrams.md)
+    - [Database Structure Diagrams](Database-Structure-Diagrams.md)
+    - [Custom Diagrams](Custom-Diagrams.md)
+    - [Edit mode](Edit-mode.md)
+- [SQL Editor](SQL-Editor.md)
+  - [Toolbar Customization](Toolbar-Customization.md)
+  - [SQL Templates](SQL-Templates.md)
+  - [SQL Assist and Auto-Complete](SQL-Assist-and-Auto-Complete.md)
+  - [AI Smart Assistance (ChatGPT)](AI-Smart-Assistance.md)
+  - [SQL Formatting](SQL-Formatting.md)
+  - [SQL Execution](SQL-Execution.md)
+  - [SQL Terminal](SQL-Terminal.md)
+  - [Variables panel](Variables-panel.md)
+  - [Query Execution Plan](Query-Execution-Plan.md)
+  - [Visual Query Builder](Visual-Query-Builder.md)
+  - [Script Management](Script-Management.md)
+  - [Client Side Commands](Client-Side-Scripting.md)
+    - [Export Command](Export-Command.md)
+  - Debug
+    - [PostgreSQL Debugger](PGDebugger.md)
+- Search
+  - [File Search](File-Search.md)
+  - [DB Full-Text Search](DB-Full-Text-Search.md)
+  - [DB Metadata Search](DB-Metadata-Search.md)
+- Data management
+  - [Schema compare](Schema-compare.md)
+  - [Data compare](Data-compare.md)
+  - [MockData generation](Mock-Data-Generation-in-DBeaver.md)
+  - [Using Liquibase in DBeaver](Using-Liquibase-in-DBeaver.md)
+- Usability enhancements
+  - [Spelling](Spelling.md)
+  - [Dashboards, DB monitoring](Dashboards.md)
+  - [Shortcuts](Shortcuts.md)
+  - [Accessibility](Accessibility-Guide.md)
+  - [Bookmarks](Bookmarks.md)
+- Security
+  - [Security in PRO products](Security-in-DBeaver-PRO.md)
+  - [Password secure storage](Security.md)
+    - [Master password](Managing-Master-Password.md)
+    - [Automation (console) security](Automation-Security.md)
+    - [Integrated security](Integrated-Security.md)
+  - [Secret Providers](Secret-Providers.md)
+- Projects
+  - [Project security](Project-security.md)
+  - [Team work (Git)](Project-team-work.md)
+
+#### Database Management
+- [Sample Database](Sample-Database.md)
+- [Database Connections](Create-Connection.md)
+  - [Edit Connection](Edit-Connection.md)
+  - [Invalidate/Reconnect to Database](Invalidate-and-Reconnect-to-Database.md)
+  - [Disconnect from Database](Disconnect-from-Database.md)
+  - [Change current user password](Change-current-user-password.md)
+  - Advanced settings
+    - [SSH Configuration](SSH-Configuration.md)
+    - [Proxy configuration](Proxy-configuration.md)
+    - [Kubernetes configuration](Kubernetes-configuration.md)
+    - [Kerberos authentication](Kerberos-Authentication.md)
+    - [AWS SSM configuration](AWS-SSM-Configuration.md)
+    - [Certificate Management](Managing-Truststore-Settings.md)
+    - [Separate Connections](Separate-Connections.md) <!--CMD:SKIP-->
+  - Cloud configuration settings
+    - [AWS Credentials](AWS-Credentials.md)
+    - [AWS SSO](AWS-SSO.md)
+    - [AWS Permissions](AWS-Permissions.md)
+    - [Azure Permissions](Azure-Permissions.md)
+    - [GCP Credentials](GCP-Credentials.md)
+    - [GCP SSO](GCP-SSO.md)
+- [Local Client Configuration](Local-Client-Configuration.md)
+- [Connection Types](Connection-Types.md)
+- [Configure Connection Initialization Settings](Configure-Connection-Initialization-Settings.md)
+- [Tableau integration](Tableau-integration-in-DBeaver.md)
+- Transactions
+  - [Auto and Manual Commit Modes](Auto-and-Manual-Commit-Modes.md)
+  - [Transaction Log](Transaction-Log.md)
+  - [Pending transactions](Pending-Transactions.md)
+- Drivers
+  - [Database drivers](Database-drivers.md)
+  - [File-based driver properties](File-based-driver-properties.md)
+  - [JDBC-ODBC bridge](ODBC-JDBC-Driver.md)
+- Tasks
+  - [Task management](Task-Management.md)
+  - [Task scheduler](Task-Scheduler.md)
+  - [Composite tasks](Composite-Tasks.md)
+- [Cloud Explorer](Cloud-Explorer.md)
+  - [AWS](AWS-Cloud-Explorer.md)
+  - [Azure](Azure-Cloud-Explorer.md)
+  - [Google](Google-Cloud-Explorer.md)
+- [Cloud Storage](Cloud-Storage.md)
+
+#### DBeaver PRO
+- [Lite Edition](Lite-Edition.md)
+- [Enterprise Edition](Enterprise-Edition.md)
+- [Ultimate Edition](Ultimate-Edition.md)
+
+#### Databases support
+- Classic
+  - [Apache Hive/Spark/Impala](Apache-Hive.md)
+  - [Cassandra](Cassandra.md)
+  - [ClickHouse](Clickhouse.md)
+  - [Couchbase](Couchbase.md)
+  - [Greenplum](Database-driver-Greenplum.md)
+  - [IBM Db2](Database-driver-IBM-Db2.md)
+  - [InfluxDB](InfluxDB.md)
+  - [MariaDB](Database-driver-MariaDB.md)
+  - [Microsoft SQL Server](Database-driver-Microsoft-SQL-Server.md)
+  - [MongoDB](MongoDB.md)
+  - [MySQL](Database-driver-MySQL.md)
+  - [Netezza](Database-driver-Netezza.md)
+  - [Oracle](Oracle.md)
+  - [PostgreSQL](Database-driver-PostgreSQL.md)
+  - [Redis](Redis.md)
+  - [Salesforce](Database-driver-Salesforce.md)
+  - [Teradata](Database-driver-Teradata.md)
+- Cloud
+  - AWS
+    - [Athena](Database-driver-Amazon-Athena.md)
+    - [DocumentDB](AWS-DocumentDB.md)
+    - [DynamoDB](AWS-DynamoDB.md)
+    - [Keyspaces](AWS-Keyspaces.md)
+    - [Neptune](Database-driver-Neptune.md)
+    - [Redshift](Database-driver-Amazon-Redshift.md)
+    - [Timestream](Database-driver-Amazon-Timestream.md)
+  - Azure
+    - [CosmosDB](Database-driver-CosmosDB.md)
+    - [Databricks](Database-driver-Azure-Databricks.md)
+  - Google
+    - [AlloyDB for PostgreSQL](Database-driver-AlloyDB-for-PostgreSQL.md)
+    - [BigQuery](Database-driver-BigQuery.md)
+    - [Bigtable](Google-Bigtable.md)
+    - [Cloud SQL for MySQL](Database-driver-MySQL-on-Google-Cloud.md)
+    - [Cloud SQL for PostgreSQL](Database-driver-PostgreSQL-on-Google-Cloud.md)
+    - [Cloud SQL for SQL Server](Database-driver-Microsoft-SQL-Server-on-Google-Cloud.md)
+    - [Firestore](Database-driver-Firestore.md)
+    - [Spanner](Database-driver-Google-Cloud-Spanner.md)
+  - [Snowflake](Snowflake.md)
+- Embedded
+  - [SQLite](Database-driver-SQLite.md)
+- File drivers
+  - [Multi Source](Database-driver-Files-MultiSource.md)
+  - [CSV](Database-driver-CSV.md)
+  - [JSON](Database-driver-JSON.md)
+  - [Parquet](Database-driver-Parquet.md)
+  - [XLSX](Database-driver-XLSX.md)
+  - [XML](Database-driver-XML.md)
+#### Customizing DBeaver
+- [Changing interface language](UI-Language.md)
+- [DBeaver extensions - Office, Debugger, SVG](Optional-extensions.md) <!--CMD:SKIP-->
+- [Installing extensions - Themes, version control, etc](Eclipse-extensions.md)
+- [User Interface Themes](User-Interface-Themes.md)
+
+#### Troubleshooting
+- [Command Line](Command-Line.md)
+- [Reset UI settings](Reset-UI-settings.md)
+- [Reset workspace](Reset-workspace.md)
+- [Troubleshooting system issues](Troubleshooting-system-issues.md)
+- [Posting issues](Posting-issues.md)
+- [Log files](Log-files.md)
+- [JDBC trace](JDBC-Tracing.md)
+- [Thread dump](Making-a-thread-dump.md)
+
+#### Admin Guide
+- [Managing connections](Admin-Manage-Connections.md)
+- [Managing variables](Admin-Variables.md)
+- [Managing drivers](Admin-Manage-Drivers.md)
+- [Managing preferences](Admin-Manage-Preferences.md)
+- [Managing restrictions](Admin-Preference-Restrictions.md)
+- [Windows Silent Install](Windows-Silent-Install.md)
+- [Snap installation](Snap-installation.md) <!--CMD:SKIP-->
+
+#### License management
+- [License Administration](License-Administration.md)
+- [How to Import License](How-to-Import-License.md)
+- [How to Reassign License](How-to-Reassign-License.md)
+
+#### Tutorials
+- [Connecting to Oracle Database using JDBC OCI driver](Connecting-to-Oracle-Database-using-JDBC-OCI-driver.md)
+- [Importing CA certificates from your local Java into DBeaver](Importing-CA-certificates-from-your-local-Java-into-DBeaver.md)
+- [SSL configuration](SSL-Configuration.md)
+- [How to set a variable if dbeaver.ini is read-only](How-to-set-a-variable-if-dbeaver-ini-is-read-only.md)
+- [New Table Creation](New-Table-Creation.md)
+  - [Creating columns](Creating-columns.md)
+  - [Implementing Constraints](Implementing-Constraints.md)
+  - [Utilizing Foreign-Keys](Utilizing-Foreign-Keys.md)
+  - [Creating Indexes](Creating-Indexes.md)
+  - [Incorporating Triggers](Incorporating-Triggers.md)
+
+#### Development  <!--CMD:SKIP-->
+- [Build from sources](Build-from-sources.md) <!--CMD:SKIP-->
+- [Develop in Eclipse](Develop-in-Eclipse.md) <!--CMD:SKIP-->
+- [Develop in IDEA](Develop-in-IDEA.md) <!--CMD:SKIP-->
+- [Develop in VS Code](https://github.com/dbeaver/dbeaver-workspace-vscode) <!--CMD:SKIP-->
+- [Resources localization](Localization.md) <!--CMD:SKIP-->
+- [Unit Tests](Unit-Tests.md) <!--CMD:SKIP-->
+- [Code contribution](Contribute-your-code.md) <!--CMD:SKIP-->

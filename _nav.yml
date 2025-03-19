@@ -1,0 +1,263 @@
+nav:
+- Getting started:
+    - Welcome: index.md
+    - First steps: Getting-started.md
+    - Installation.md
+    - How-to-Import-License.md
+    - Application-Window-Overview.md
+    - Basic-operations-with-DBeaver.md
+- Configure connection:
+    - Create-Connection.md
+    - Disconnect-from-Database.md
+    - Edit-Connection.md
+    - Invalidate-and-Reconnect-to-Database.md
+    - Local-Client-Configuration.md
+    - Connection-Types.md
+    - Separate-Connections.md
+    - Configure-Connection-Initialization-Settings.md
+    - Managing-Master-Password.md
+    - Security-in-DBeaver-PRO.md
+    - Connecting-to-Oracle-Database-using-JDBC-OCI-driver.md
+    - Managing-security-restrictions-for-database-connection.md
+    - Network configuration settings:
+        - SSH-Configuration.md
+        - SSL-Configuration.md
+        - Proxy-configuration.md
+        - Kubernetes-configuration.md
+        - AWS-SSM-Configuration.md
+    - System operations and security:
+        - Working-with-Shell-Commands-in-DBeaver.md
+        - Change-current-user-password.md
+    - Databases authentication models:
+        - Database-authentication-models.md
+        - Authentication-LDAP-Mechanism.md
+        - Authentication-Database-Native.md
+        - Authentication-DBeaver-profile.md
+        - Kerberos-Authentication.md
+        - Authentication-Microsoft-Entra-ID.md
+        - Authentication-MongoDB.md
+        - Authentication-PostgreSQL-Pgpass.md
+        - Authentication-PostgreSQL-SSPI.md
+        - Connecting-to-Oracle-databases.md
+        - Authentication-Salesforce.md
+        - Authentication-MySQL-Two-factor.md
+    - Cloud databases configuration:
+        - Cloud Explorer tools:
+            - Cloud-Explorer.md
+            - AWS-Cloud-Explorer.md
+            - Azure-Cloud-Explorer.md
+            - Google-Cloud-Explorer.md
+        - Cloud-Storage.md
+        - Cloud settings in DBeaver:
+            - AWS-Permissions.md
+            - AWS-SSO.md
+            - GCP-SSO.md
+            - AWS-Credentials.md
+            - GCP-Credentials.md
+    - Driver settings:
+        - Database-drivers.md
+        - How-to-add-additional-artifacts-to-the-driver.md
+        - ODBC-JDBC-Driver.md
+        - Deprecated-legacy-ODBC-driver.md
+        - JDBC-Time-Zones.md
+        - JDBC-Tracing.md
+- Databases support:
+    - Classic:
+      - Apache-Hive.md
+      - Cassandra.md
+      - Clickhouse.md
+      - Couchbase.md
+      - IBM Db2: Database-driver-IBM-Db2.md
+      - Greenplum: Database-driver-Greenplum.md
+      - InfluxDB.md
+      - MariaDB: Database-driver-MariaDB.md
+      - Microsoft SQL Server: Database-driver-Microsoft-SQL-Server.md
+      - MongoDB: MongoDB.md
+      - MySQL: Database-driver-MySQL.md
+      - Netezza: Database-driver-Netezza.md
+      - Oracle.md
+      - PostgreSQL: Database-driver-PostgreSQL.md
+      - Redis.md
+      - Salesforce: Database-driver-Salesforce.md
+      - Teradata: Database-driver-Teradata.md
+    - Cloud:
+      - AWS:
+        - Athena: Database-driver-Amazon-Athena.md
+        - DocumentDB: AWS-DocumentDB.md
+        - DynamoDB: AWS-DynamoDB.md
+        - Keyspaces: AWS-Keyspaces.md
+        - Neptune: Database-driver-Neptune.md
+        - Redshift: Database-driver-Amazon-Redshift.md
+        - Timestream: Database-driver-Amazon-Timestream.md
+      - Azure:
+        - CosmosDB: Database-driver-CosmosDB.md
+        - Databricks: Database-driver-Azure-Databricks.md
+      - Google:
+        - AlloyDB for PostgreSQL: Database-driver-AlloyDB-for-PostgreSQL.md
+        - BigQuery: Database-driver-BigQuery.md
+        - Bigtable: Google-Bigtable.md
+        - MySQL on Google Cloud: Database-driver-MySQL-on-Google-Cloud.md
+        - PostgreSQL on Google Cloud: Database-driver-PostgreSQL-on-Google-Cloud.md
+        - Microsoft SQL Server on Google Cloud: Database-driver-Microsoft-SQL-Server-on-Google-Cloud.md
+        - Firestore: Database-driver-Firestore.md
+        - Google Cloud Spanner: Database-driver-Google-Cloud-Spanner.md
+      - Snowflake.md
+    - Embedded:
+      - CSV: Database-driver-CSV.md
+      - Parquet: Database-driver-Parquet.md
+      - SQLite: Database-driver-SQLite.md
+      - XLSX: Database-driver-XLSX.md
+- Features:
+    - Database Navigator panel:
+        - Database-Navigator.md
+        - Simple-and-Advanced-View.md
+        - Configure-Filters.md
+        - Filter-Database-Objects.md
+        - Bookmarks.md
+    - Projects workspace:
+        - Projects.md
+        - Projects-View.md
+        - Project-Explorer.md
+        - Project-security.md
+    - Editors in DBeaver:
+        - Editors.md
+        - Database-Object-Editor.md
+        - Data Editor tools:
+            - Data-Editor.md
+            - Viewing and editing data:
+                - Data-View-and-Format.md
+                - Data-Filters.md
+                - Data-Viewing-and-Editing.md
+                - Data-Refresh.md
+                - Navigation.md
+            - Data operations:
+                - Panels.md
+                - Managing-Data-Formats.md
+                - Managing-Charts.md
+                - Virtual-Keys.md
+            - Advanced data types:
+                - Working-with-Spatial-GIS-data.md
+                - Working-with-XML-and-JSON.md
+                - Virtual-column-expressions.md
+                - Mock-Data-Generation-in-DBeaver.md
+            - PostgreSQL-Arrays.md
+            - PostgreSQL-Extensions.md
+        - SQL Editor tools:
+            - SQL-Editor.md
+            - Query execution and management tools:
+                - SQL-Execution.md
+                - Query-Execution-Plan.md
+                - Script-Management.md
+            - Query development and assistance tools:
+                - SQL-Assist-and-Auto-Complete.md
+                - SQL-Templates.md
+                - SQL-Generation.md
+                - SQL-Plus-Script-Execution.md
+                - Visual-Query-Builder.md
+                - SQL-Formatting.md
+                - Variables-panel.md
+                - Spelling.md
+            - SQL-Terminal.md
+            - AI-Smart-Assistance.md
+            - Client-Side-Scripting.md
+            - Export-Command.md
+            - Pre-configured-Variables.md
+        - Entity Relation Diagrams:
+            - ER-Diagrams.md
+            - Database-Structure-Diagrams.md
+            - Custom-Diagrams.md
+            - Edit-mode.md
+        - Properties-Editor.md
+        - SQL-Code-Editor.md
+        - Dashboards.md
+        - Work with transactions in DBeaver:
+            - Transaction-Log.md
+            - Pending-Transactions.md
+            - Auto-and-Manual-Commit-Modes.md
+        - Query-Manager.md
+    - Data import/export and operations:
+        - Data transfer:
+            - Data-transfer.md
+            - Data-export.md
+            - Data-import.md
+        - Data-Import-and-Replace.md
+        - Data-migration.md
+        - Data-transfer-email.md
+        - Data-transfer-external-storage.md
+        - Data-compare.md
+        - Backup-Restore.md
+    - Schema compare:
+        - Schema-compare.md
+        - Using-Liquibase-in-DBeaver.md
+    - Search:
+        - Search: Search-Tool.md
+        - Data-Search.md
+        - DB-Full-Text-Search.md
+        - DB-Metadata-Search.md
+        - File-Search.md
+    - Tasks:
+        - Task-Management.md
+        - Task-Scheduler.md
+        - Composite-Tasks.md
+    - Integrated tools:
+        - Project-team-work.md
+        - Tableau-integration-in-DBeaver.md
+        - PGDebugger.md
+        - Optional-extensions.md
+        - Lock-Manager.md
+        - Extension-Office.md
+        - Eclipse-extensions.md
+    - Views.md
+- DBeaver configuration:
+    - User interface in DBeaver:
+        - Accessibility-Guide.md
+        - User-Interface-Themes.md
+        - UI-Language.md
+        - Toolbar-Customization.md
+        - Reset-UI-settings.md
+        - Workspace:
+            - Workspace-Location.md
+            - Reset-workspace.md
+    - Shortcuts.md
+    - Managing-Truststore-Settings.md
+    - Configuration-files-in-DBeaver.md
+- DBeaver editions:
+    - Lite-Edition.md
+    - Enterprise-Edition.md
+    - Ultimate-Edition.md
+- Tutorials:
+    - New-Table-Creation.md
+    - Incorporating-Triggers.md
+    - Creating-columns.md
+    - Creating-Indexes.md
+    - Implementing-Constraints.md
+    - Utilizing-Foreign-Keys.md
+    - Sample-Database.md
+    - How-to-work-with-database-Partitions.md
+    - How-to-import-Connections-from-External-Tools.md
+- Support and development:
+    - Admin preferences in DBeaver:
+        - Admin-Manage-Preferences.md
+        - Admin-Manage-Connections.md
+        - Admin-Manage-Drivers.md
+        - Admin-Preference-Restrictions.md
+        - Admin-Variables.md
+    - Command-Line.md
+    - Session-Manager-Guide.md
+    - Troubleshooting in DBeaver:
+        - Log-files.md
+        - Background-Tasks.md
+        - Troubleshooting-system-issues.md
+        - Making-a-thread-dump.md
+        - Posting-issues.md
+        - How-to-set-a-variable-if-dbeaver-ini-is-read-only.md
+        - License administration:
+            - License-Administration.md
+            - How-to-Reassign-License.md
+            - Differences-between-license-types.md
+    - Windows-Silent-Install.md
+    - Snap-installation.md
+    - Importing-CA-certificates-from-your-local-Java-into-DBeaver.md
+    - Statistics-Collection.md
+    - DBeaver-release-cycles.md
+    - Customer-technical-support-information.md
